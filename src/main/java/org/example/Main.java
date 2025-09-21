@@ -11,6 +11,6 @@ public class Main {
     }
 
     private static String goodbyeWorld() {
-        return "Goodbye from branchB";
+        return "Goodbye from branchC";
     }
 }
