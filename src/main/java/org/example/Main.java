@@ -7,7 +7,7 @@ public class Main {
     }
 
     private static String helloWorld() {
-        return "Hello from branchA!";
+        return "ہیلو دنیا"; // Urdu for Hello World
     }
 
     private static String goodbyeWorld() {
